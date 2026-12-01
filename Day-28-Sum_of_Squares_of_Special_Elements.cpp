@@ -50,6 +50,6 @@ int main() {
         nums.push_back(x);
     }
     cout << sumOfSquares(nums) << endl;
-
+    
     return 0;
 }
