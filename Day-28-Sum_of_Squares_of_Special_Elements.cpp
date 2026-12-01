@@ -1,5 +1,5 @@
 /*
- * DATE: 26/12/2026
+ * DATE: 26/11/2026
  *
  * PROBLEM LINK:  https://leetcode.com/problems/sum-of-squares-of-special-elements/
  * PROBLEM STATEMENT: Sum of Squares of Special Elements 
